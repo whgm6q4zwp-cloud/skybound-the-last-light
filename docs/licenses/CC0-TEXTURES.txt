@@ -1,0 +1,43 @@
+CC0 textures used by Skybound: The Last Light
+Every file under assets/cc0 comes from Poly Haven (https://polyhaven.com), ambientCG (https://ambientcg.com) or,
+for mushroom_inat, photographs on iNaturalist (https://www.inaturalist.org), all under CC0 1.0 (public domain
+dedication, https://creativecommons.org/publicdomain/zero/1.0/): no attribution is required. They are listed here
+for the record. The files were re-encoded and their normal / height maps normalised by tools/cc0-import.py
+(mushroom_inat: an atlas made by tools/mush-import.py).
+
+cliff_side — "Cliff Side" by James Ray Cock, Jenelle van Heerden, Dario Barresi
+  https://polyhaven.com/a/cliff_side — CC0 1.0 — real size 1.83 x 1.83 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-14
+
+rock_boulder_dry — "Rock Boulder Dry" by Dimitrios Savva, Rico Cilliers
+  https://polyhaven.com/a/rock_boulder_dry — CC0 1.0 — real size 1.80 x 1.80 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-14
+
+sandstone_blocks_08 — "Sandstone Blocks 08" by Rob Tuytel
+  https://polyhaven.com/a/sandstone_blocks_08 — CC0 1.0 — real size 3.00 x 3.00 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-14
+
+bark_willow_02 — "Bark Willow 02" by Charlotte Baglioni
+  https://polyhaven.com/a/bark_willow_02 — CC0 1.0 — real size 2.15 x 2.15 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-14
+
+clay_roof_tiles_03 — "Clay Roof Tiles 03" by Amal Kumar
+  https://polyhaven.com/a/clay_roof_tiles_03 — CC0 1.0 — real size 2.60 x 2.60 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-18
+
+roof_slates_02 — "Roof Slates 02" by Rob Tuytel
+  https://polyhaven.com/a/roof_slates_02 — CC0 1.0 — real size 3.00 x 3.00 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-18
+
+reed_roof_04 — "Reed Roof 04" by Rob Tuytel
+  https://polyhaven.com/a/reed_roof_04 — CC0 1.0 — real size 2.50 x 2.50 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-18
+
+stone_tiles_02 — "Stone Tiles 02" by Charlotte Baglioni
+  https://polyhaven.com/a/stone_tiles_02 — CC0 1.0 — real size 2.00 x 2.00 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-18
+
+rock_tile_floor — "Rock Tile Floor" by Charlotte Baglioni
+  https://polyhaven.com/a/rock_tile_floor — CC0 1.0 — real size 1.96 x 1.96 m — maps: diff, nor_gl, rough, ao, disp (1K JPG) — imported 2026-11-18
+
+travertine_009 — "Travertine 009" by ambientCG (Lennart Demes)
+  https://ambientcg.com/a/Travertine009 — CC0 1.0 — real size 1.20 x 1.20 m — maps: Color, NormalGL, Roughness, Displacement (1K JPG), occlusion as above — imported 2026-11-18
+
+mushroom_inat — texture atlas made by tools/mush-import.py from five CC0 photographs on iNaturalist (CC0 1.0, no rights reserved; licence checked through the iNaturalist API on 2026-11-26)
+  stem : Laccaria amethystina, stem, side view — https://www.inaturalist.org/observations/184005032 — photo 321121089 by katie931 — 1365x2048 — md5 18faf744a125fd2b88a7279b7c58d37d
+  gills: Entoloma hochstetteri, gills from below — https://www.inaturalist.org/observations/156784279 — photo 271140155 by hllrnnr — 1915x2048 — md5 f7a9bc7f2ba05927ec6d68e330e83935
+  capA : Laccaria amethystina, cap from above — https://www.inaturalist.org/observations/321467571 — photo 581384847 by f_biguzzi — 1536x2048 — md5 a99f61a781e49d95a7f5ea2d8ea92ede
+  capB : Mycena interrupta, cap from above — https://www.inaturalist.org/observations/214152324 — photo 378502413 by robbiebgraham — 2048x1365 — md5 2d324ce1211ff2691d81b77c161f1f5a
+  capC : Gliophorus sp. (a waxcap), cap from above — https://www.inaturalist.org/observations/251174448 — photo 449373792 by concannonjm — 1502x1560 — md5 c30d0bf3c2fbea5a0acabafce7146204

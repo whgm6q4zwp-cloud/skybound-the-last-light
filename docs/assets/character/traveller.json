@@ -1,0 +1,19 @@
+{
+  "name": "小琴",
+  "toonGain": 0.6,
+  "hairGravity": 0.25,
+  "air": { "gain": 0.035, "max": 0.9, "wind": 1.2 },
+  "skirt": { "pattern": "_Skirt", "upMax": 0 },
+  "modesty": { "knees": 0.8, "flexFrom": 0.35, "flexTo": 0.9, "weight": 1 },
+  "motion": {
+    "idle": "idle",
+    "idleWeight": 0.85,
+    "runArms": "sprint",
+    "groundArmClip": "jogLoopArms",
+    "arms": { "run": { "upright": 0.20 } },
+    "runArmsWeight": 1,
+    "armDrop": 0.55,
+    "getUp": { "first": 0.55, "pause": 0.7, "second": 0.8 },
+    "sit": { "down": 0.72, "up": 0.85 }
+  }
+}

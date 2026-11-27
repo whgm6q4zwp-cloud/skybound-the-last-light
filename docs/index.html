@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- 雲海燈塔：失落的群島 — Skybound: The Last Light · © 2026 Skybound: The Last Light. All rights reserved. -->
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>云海灯塔：失落的群岛 — Skybound: The Last Light</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="一款关于天空浮岛、自由滑翔与重燃灯塔的治愈系 3D 探索游戏。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231d3557'/%3E%3Cpath d='M26 54 L29 22 H35 L38 54 Z' fill='%23f4e7c9'/%3E%3Ccircle cx='32' cy='18' r='7' fill='%23ffd166'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.2fb78174ae.css">
+<style>
+#boot-help{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(120% 90% at 50% 30%,#2b4a86 0%,#172646 55%,#0b1226 100%);color:#f7efdc;font:16px/1.9 "Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC","Microsoft YaHei UI",system-ui,sans-serif}
+#boot-help[hidden]{display:none}
+#boot-help .card{max-width:600px;padding:30px 36px;border-radius:20px;background:rgba(12,20,44,.6);border:1px solid rgba(247,239,220,.2)}
+#boot-help h1{margin:0 0 6px;font-size:24px;font-weight:500;letter-spacing:.3em;text-align:center}
+#boot-help .why{margin:0 0 14px;text-align:center;color:#ffe2a0;font-size:14px}
+#boot-help ul{margin:0;padding-left:1.3em}
+</style>
+<script defer src="assets/vendor.5fb6963f7a.js"></script>
+<script defer src="assets/game.53054bf752.js"></script>
+</head>
+<body>
+<canvas id="game" tabindex="0"></canvas>
+<div id="ui"><div id="loading" class="screen"><div class="mark"></div><h1>云海灯塔</h1><div class="label">正在加载</div><div class="track"><div class="fill"></div></div></div></div>
+<noscript><div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#101a36;color:#f7efdc;font:18px system-ui,sans-serif;z-index:300">请启用 JavaScript 后进入游戏。</div></noscript>
+<div id="boot-help" hidden><div class="card"><h1>游戏未能启动</h1><p class="why"></p></div></div>
+<script>// Classic script, also inlined into the offline build. Works before WebGL and ES modules start.
+(function () {
+  var language = 'zh-Hans';
+  try {
+    var saved = JSON.parse(localStorage.getItem('skybound-settings-v1'));
+    if (saved && (saved.language === 'en' || saved.language === 'zh-Hant')) language = saved.language;
+  } catch { /* use the default when storage is unavailable */ }
+  function pick(simple, traditional, english) {
+    return language === 'en' ? english : language === 'zh-Hant' ? traditional : simple;
+  }
+
+  document.documentElement.lang = language;
+  document.title = pick('云海灯塔：失落的群岛 — Skybound: The Last Light', '雲海燈塔：失落的群島 — Skybound: The Last Light', 'Skybound: The Last Light');
+  document.querySelector('#loading h1').textContent = pick('云海灯塔', '雲海燈塔', 'Skybound');
+  document.querySelector('#loading .label').textContent = pick('正在加载', '正在載入', 'Loading');
+  var box = document.getElementById('boot-help');
+  function show(why) {
+    if (window.__skyboundBooted) return;
+    box.querySelector('h1').textContent = pick('游戏未能启动', '遊戲未能啟動', 'The game could not start');
+    box.querySelector('.why').textContent = why;
+    box.hidden = false;
+  }
+
+  if (box.hasAttribute('data-source') && location.protocol === 'file:') {
+    show(pick('请关闭此标签页，双击游戏文件夹里的「開始遊戲.bat」。浏览器会自动打开本机游戏。也可以在游戏文件夹里运行 node server.js --open。',
+      '請關閉這個分頁，雙擊遊戲資料夾裡的「開始遊戲.bat」。瀏覽器會自動開啟本機遊戲。也可以在遊戲資料夾執行 node server.js --open。',
+      'Close this tab and double-click 開始遊戲.bat in the game folder. Your browser will open the local game. You can also run node server.js --open in that folder.'));
+    return;
+  }
+  addEventListener('error', function (event) {
+    if (event.target && event.target.tagName === 'SCRIPT') {
+      show(pick('游戏文件加载失败。请刷新页面再试一次。', '遊戲檔案載入失敗。請重新整理頁面再試一次。', 'The game files could not load. Refresh the page to try again.'));
+    }
+  }, true);
+  addEventListener('load', function () {
+    setTimeout(function () {
+      show(pick('游戏未响应。请用新版 Chrome、Edge 或 Firefox 刷新页面，并确认已启用硬件加速。',
+        '遊戲沒有回應。請用新版 Chrome、Edge 或 Firefox 重新整理頁面，並確認已啟用硬體加速。',
+        'The game did not respond. Refresh in a recent version of Chrome, Edge or Firefox with hardware acceleration enabled.'));
+    }, 5000);
+  });
+})();
+</script>
+</body>
+</html>
